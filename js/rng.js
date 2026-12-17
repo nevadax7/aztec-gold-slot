@@ -1,0 +1,1 @@
+export const rand=n=>{if(!Number.isInteger(n)||n<=0)throw new RangeError('n');const a=new Uint32Array(1),limit=Math.floor(4294967296/n)*n;do{crypto.getRandomValues(a)}while(a[0]>=limit);return a[0]%n};
